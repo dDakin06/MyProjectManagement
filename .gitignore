@@ -1,0 +1,79 @@
+# ==========================
+# PYTHON / DJANGO PROJECTS
+# ==========================
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+db.sqlite3
+*.db
+*.sqlite3
+
+# Media and static (runtime generated)
+media/
+staticfiles/
+static_root/
+*.log
+
+# Django stuff
+local_settings.py
+.env
+*.pot
+*.py,cover
+*.mo
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+coverage.xml
+*.spec
+
+# VSCode / IDEs / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+
+# ==========================
+# END
+# ==========================
