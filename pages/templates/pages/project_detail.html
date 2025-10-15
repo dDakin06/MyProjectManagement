@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Project {{ project.id }} — {{ project.name }}</title>
+</head>
+<body>
+  <!-- Breadcrumbs -->
+  <nav aria-label="breadcrumb">
+    <ol>
+      <li><a href="/projects/">Projects</a></li>
+      <li aria-current="page">{{ project.name }}</li>
+    </ol>
+  </nav>
+
+  <h1>{{ project.name }}</h1>
+  {% if project.description %}
+    <p>{{ project.description }}</p>
+  {% endif %}
+
+  <hr>
+
+  <!-- Boards section (optional, if you have a Board model with FK to Project) -->
+  <section>
+    <h2>Boards</h2>
+    {% if boards %}
+      <ul>
+        {% for b in boards %}
+          <li>
+            {{ b.name }}
+            <!-- later you can link to: /projects/{{ project.id }}/boards/{{ b.id }}/ -->
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No boards yet.</p>
+    {% endif %}
+  </section>
+
+  <hr>
+
+  <!-- Labels section (optional, if you have a Label model with FK to Project) -->
+  <section>
+    <h2>Labels</h2>
+    {% if labels %}
+      <ul>
+        {% for lbl in labels %}
+          <li>{{ lbl.name }}</li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No labels yet.</p>
+    {% endif %}
+  </section>
+
+  <p><a href="/projects/">Back to Projects</a></p>
+</body>
+</html>

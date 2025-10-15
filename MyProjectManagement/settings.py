@@ -40,6 +40,10 @@ INSTALLED_APPS = [
     'rest_framework',
     'import_export',
     'projects_tool',
+    'crispy_forms',
+    'crispy_bootstrap5',
+    'pages', 
+
 ]
 
 REST_FRAMEWORK = {
@@ -58,6 +62,20 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
+CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap5"
+CRISPY_TEMPLATE_PACK = "bootstrap5"
+
+TEMPLATES = [
+    {
+        # ...
+        "OPTIONS": {
+            "context_processors": [
+                # ...
+                "django.contrib.messages.context_processors.messages",
+            ],
+        },
+    },
+]
 ROOT_URLCONF = 'MyProjectManagement.urls'
 
 TEMPLATES = [
